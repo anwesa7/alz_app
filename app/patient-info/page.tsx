@@ -839,7 +839,7 @@ export default function PatientInfoPage() {
                     <SelectItem value="vegetarian">Vegetarian</SelectItem>
                     <SelectItem value="vegan">Vegan</SelectItem>
                     <SelectItem value="keto">Ketogenic</SelectItem>
-                    <SelectItem value="low-carb">Low Carb</SelectItem>
+                    <SelectItem value="low-crab">Low Crab</SelectItem>
                     <SelectItem value="other">Other</SelectItem>
                   </SelectContent>
                 </Select>
