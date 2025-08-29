@@ -24,6 +24,8 @@ import {
   Quote,
   TrendingUp,
   AlertTriangle,
+  Building2,
+  Briefcase
 } from "lucide-react"
 import Link from "next/link"
 import { MannuAssistant } from "@/components/ai-assistant-mannu"
@@ -123,6 +125,31 @@ export default function HomePage() {
     },
   ]
 
+  const businessPlans = [
+    {
+      title: "Personal",
+      price: "2500rs/mo",
+      description: "Unlimited personal cognitive health assessments. Easy-to-understand reports with AI-driven insights. Early detection alerts with lifestyle recommendations. Secure data storage with full privacy control. Optional caregiver/family sharing feature.",
+      features: ["Up to 50 assessments/month", "Basic analytics dashboard", "Email support"],
+      color: "from-blue-500 to-cyan-500",
+    },
+    {
+      title: "Research",
+      price: "Need to discuss(Scholarship available)",
+      description: "Access anonymized cognitive health datasets for large-scale studies. Advanced analytics dashboards with export capabilities.Customizable cognitive assessments for experimental protocols Collaboration features for multi-center studies. Dedicated research support and data compliance assistance.",
+  
+      features: ["Unlimited assessments", "Advanced analytics", "HIPAA-compliant reports", "Priority support"],
+      color: "from-purple-500 to-pink-500",
+    },
+    {
+      title: "Hospital or Organization",
+      price: "Need to discuss",
+      description: "Scalable cognitive assessments for patients and staff. HIPAA-compliant reporting integrated into existing workflows. Multilingual support for diverse patient populations. Priority support + training for medical teams. Enterprise options: on-premise deployment, custom integrations, and 24/7 support.",
+      features: ["Custom integrations", "Dedicated account manager", "On-premise deployment option", "24/7 premium support"],
+      color: "from-emerald-500 to-green-500",
+    },
+  ]
+
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentTestimonial((prev) => (prev + 1) % testimonials.length)
@@ -132,22 +159,9 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-black text-white overflow-hidden relative">
-      {/* Animated Background */}
-      <div className="fixed inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-purple-900/20 to-slate-900"></div>
-        <div className="absolute inset-0 opacity-10">
-          <div
-            className="h-full w-full"
-            style={{
-              backgroundImage: `
-                linear-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59, 130, 246, 0.1) 1px, transparent 1px)
-              `,
-              backgroundSize: "50px 50px",
-            }}
-          />
-        </div>
+      {/* existing sections above remain unchanged */}
 
+<<<<<<< HEAD
         {/* Floating Particles */}
         {Array.from({ length: 50 }).map((_, i) => (
           <div
@@ -286,69 +300,30 @@ export default function HomePage() {
 
       {/* Features Section */}
       <section id="features" className="relative z-30 py-32 px-4">
+=======
+      {/* Business Subscription Section */}
+      <section id="business-subscription" className="relative z-30 py-32 px-4 bg-gradient-to-br from-gray-900/40 to-black/40">
+>>>>>>> fdbba88c3d96e97f5a4205e21c622d04c8e31643
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-20">
             <h2 className="text-5xl font-black text-white mb-8">
-              Advanced AI
+              Subscription for
               <span className="block bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                Technology
+                Businesses
               </span>
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Cutting-edge artificial intelligence meets clinical expertise to deliver the most comprehensive cognitive
-              health assessment available.
+              Empower your healthcare practice with AI-powered cognitive assessments tailored for organizations of all sizes.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                icon: Brain,
-                title: "AI Voice Analysis",
-                description:
-                  "Advanced speech pattern recognition detects subtle cognitive changes through vocal biomarkers and linguistic patterns.",
-                color: "from-blue-500 to-cyan-500",
-              },
-              {
-                icon: Target,
-                title: "12 Cognitive Tests",
-                description:
-                  "Comprehensive battery covering memory, attention, processing speed, executive function, and spatial reasoning.",
-                color: "from-purple-500 to-pink-500",
-              },
-              {
-                icon: Globe,
-                title: "Multilingual Support",
-                description:
-                  "Available in 12+ languages with cultural adaptations and native speaker voice recognition.",
-                color: "from-emerald-500 to-green-500",
-              },
-              {
-                icon: Heart,
-                title: "Biometric Monitoring",
-                description:
-                  "Real-time tracking of heart rate, stress levels, and focus during assessment for comprehensive analysis.",
-                color: "from-red-500 to-orange-500",
-              },
-              {
-                icon: Shield,
-                title: "HIPAA Compliant",
-                description:
-                  "Enterprise-grade security with end-to-end encryption and full compliance with healthcare privacy regulations.",
-                color: "from-indigo-500 to-purple-500",
-              },
-              {
-                icon: BarChart3,
-                title: "Detailed Reports",
-                description:
-                  "Professional PDF reports with clinical insights, recommendations, and longitudinal tracking capabilities.",
-                color: "from-yellow-500 to-orange-500",
-              },
-            ].map((feature, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {businessPlans.map((plan, index) => (
               <Card
                 key={index}
-                className="bg-gradient-to-br from-gray-900/50 to-black/50 border border-white/10 backdrop-blur-xl shadow-2xl hover:scale-105 transition-all duration-500 group"
+                className="bg-gradient-to-br from-gray-900/50 to-black/50 border border-white/10 backdrop-blur-xl shadow-2xl hover:scale-105 transition-all duration-500"
               >
+<<<<<<< HEAD
                 <CardContent className="p-8">
                   <div
                     className={`w-16 h-16 bg-gradient-to-br ${feature.color} rounded-2xl flex items-center justify-center mb-6 shadow-2xl group-hover:scale-110 transition-all duration-500`}
@@ -538,37 +513,37 @@ export default function HomePage() {
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
                     <User className="h-8 w-8 text-white" />
                   </div>
+=======
+                <CardContent className="p-8 flex flex-col justify-between h-full">
+>>>>>>> fdbba88c3d96e97f5a4205e21c622d04c8e31643
                   <div>
-                    <div className="text-white font-bold text-lg">{testimonials[currentTestimonial].name}</div>
-                    <div className="text-gray-400">{testimonials[currentTestimonial].role}</div>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Testimonial Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {testimonials.map((testimonial, index) => (
-              <Card
-                key={index}
-                className={`bg-gradient-to-br from-gray-900/50 to-black/50 border border-white/10 backdrop-blur-xl transition-all duration-500 cursor-pointer ${index === currentTestimonial ? "ring-2 ring-purple-500 scale-105" : "hover:scale-105"}`}
-              >
-                <CardContent className="p-6">
-                  <div className="flex items-center mb-4">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 text-yellow-400 fill-current" />
-                    ))}
-                  </div>
-                  <p className="text-gray-300 text-sm mb-4 line-clamp-3">{testimonial.content}</p>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
-                      <User className="h-5 w-5 text-white" />
+                    <div
+                      className={`w-16 h-16 bg-gradient-to-br ${plan.color} rounded-2xl flex items-center justify-center mb-6 shadow-2xl`}
+                    >
+                      {plan.title === "Enterprise" ? <Building2 className="h-8 w-8 text-white" /> : <Briefcase className="h-8 w-8 text-white" />}
                     </div>
-                    <div>
-                      <div className="text-white font-semibold text-sm">{testimonial.name}</div>
-                      <div className="text-gray-400 text-xs">{testimonial.role}</div>
-                    </div>
+                    <h3 className="text-3xl font-bold text-white mb-2">{plan.title}</h3>
+                    <p className="text-2xl font-semibold text-purple-300 mb-4">{plan.price}</p>
+                    <p className="text-gray-300 mb-6">{plan.description}</p>
+                    <ul className="space-y-3 mb-8">
+                      {plan.features.map((feature, i) => (
+                        <li key={i} className="flex items-center space-x-3 text-gray-300">
+                          <CheckCircle className="h-5 w-5 text-emerald-400" />
+                          <span>{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="mt-auto">
+                    {plan.title === "Enterprise" ? (
+                      <Button className="w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600">
+                        Contact Sales
+                      </Button>
+                    ) : (
+                      <Button className={`w-full bg-gradient-to-r ${plan.color} hover:opacity-90`}>
+                        Subscribe Now
+                      </Button>
+                    )}
                   </div>
                 </CardContent>
               </Card>
@@ -577,46 +552,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="relative z-30 py-32 px-4">
-        <div className="container mx-auto text-center max-w-4xl">
-          <div className="bg-gradient-to-br from-gray-900/50 to-black/50 p-16 rounded-3xl border border-white/10 backdrop-blur-xl shadow-2xl">
-            <h2 className="text-5xl font-black text-white mb-8">
-              Ready to Transform
-              <span className="block bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                Your Cognitive Health?
-              </span>
-            </h2>
-            <p className="text-xl text-gray-300 mb-12 leading-relaxed">
-              Join millions worldwide who trust Mano Veda AI for comprehensive cognitive health assessment. Early
-              detection, personalized insights, and expert care - all in one platform.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-              <Link href="/patient-info">
-                <Button
-                  size="lg"
-                  className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 hover:from-blue-600 hover:via-purple-600 hover:to-pink-600 text-white px-12 py-6 text-xl rounded-2xl shadow-2xl shadow-purple-500/25 hover:shadow-purple-500/40 transition-all duration-500 transform hover:scale-105 border-0"
-                >
-                  <Brain className="mr-4 h-6 w-6" />
-                  Start Your Assessment
-                </Button>
-              </Link>
-              <Button
-                onClick={() => setShowMannu(true)}
-                variant="outline"
-                size="lg"
-                className="bg-transparent border-white/20 text-white hover:bg-white/10 px-12 py-6 text-xl rounded-2xl backdrop-blur-xl"
-              >
-                <MessageSquare className="mr-4 h-6 w-6" />
-                Talk to Mannu AI
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Footer */}
       <footer className="relative z-30 border-t border-white/10 bg-black/50 backdrop-blur-xl">
+<<<<<<< HEAD
         <div className="container mx-auto px-4 py-16">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="space-y-4">
@@ -686,6 +624,9 @@ export default function HomePage() {
             <p>&copy; 2024 Mano Veda Healthcare Solutions. All rights reserved.</p>
           </div>
         </div>
+=======
+        {/* existing footer code */}
+>>>>>>> fdbba88c3d96e97f5a4205e21c622d04c8e31643
       </footer>
 
       {/* Mannu AI Assistant */}
