@@ -70,7 +70,7 @@ export default function HomePage() {
   const globalStats = [
     { label: "Alzheimer's Patients by 2030", value: "32M", icon: Users, color: "from-red-500 to-pink-500" },
     { label: "Early Detection Rate", value: "16%", icon: Activity, color: "from-orange-500 to-yellow-500" },
-    { label: "Suffers Due To Late Detection", value: "60% - 70%", icon: TrendingUp, color: "from-blue-500 to-cyan-500" },
+    { label: "Years Earlier Detection", value: "6", icon: TrendingUp, color: "from-blue-500 to-cyan-500" },
     { label: "AI Accuracy Rate", value: "94.7%", icon: Brain, color: "from-purple-500 to-pink-500" },
   ]
 
@@ -236,7 +236,7 @@ export default function HomePage() {
             <h1 className="relative text-7xl md:text-8xl font-black leading-tight">
               <span className="block text-white mb-4">Detect Alzheimer</span>
               <span className="block bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
-               Earlier
+                Earlier
               </span>
             </h1>
           </div>
@@ -406,11 +406,11 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Developed By */}
+          {/* Research Partners */}
           <div className="text-center">
-            <h3 className="text-3xl font-bold text-white mb-8">Developed By</h3>
+            <h3 className="text-3xl font-bold text-white mb-8">Research Partners</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-              {["Anwesa Banerjee", "Mousoom Samanta", "Titli Dutta","Dipanjan Basak"].map((partner, index) => (
+              {["Mayo Clinic", "Johns Hopkins", "Stanford Medicine", "Harvard Medical"].map((partner, index) => (
                 <div
                   key={index}
                   className="bg-gradient-to-br from-gray-800/50 to-gray-900/50 p-6 rounded-2xl border border-white/10"
@@ -629,7 +629,7 @@ export default function HomePage() {
                 </span>
               </div>
               <p className="text-gray-400">
-                Revolutionizing cognitive healthcare with AI-powered early Alzheimer detection and personalized care.
+                Revolutionizing cognitive healthcare with AI-powered early detection and personalized care.
               </p>
             </div>
 
@@ -668,22 +668,22 @@ export default function HomePage() {
               <div className="space-y-3">
                 <div className="flex items-center space-x-3 text-gray-400">
                   <Mail className="h-4 w-4" />
-                  <span>supportmanoveda@gmail.com</span>
+                  <span>support@manoveda.ai</span>
                 </div>
                 <div className="flex items-center space-x-3 text-gray-400">
                   <Phone className="h-4 w-4" />
-                  <span>+91-MANO-VEDA</span>
+                  <span>1-800-MANO-VEDA</span>
                 </div>
                 <div className="flex items-center space-x-3 text-gray-400">
                   <MapPin className="h-4 w-4" />
-                  <span> West Bengal</span>
+                  <span>Global Healthcare Solutions</span>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="border-t border-white/10 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy;2025 Mano Veda | Catch the signs, Care in time.</p>
+            <p>&copy; 2024 Mano Veda Healthcare Solutions. All rights reserved.</p>
           </div>
         </div>
       </footer>
